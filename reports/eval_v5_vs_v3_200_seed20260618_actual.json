@@ -1,0 +1,18 @@
+{
+  "avg_steps": 105.9,
+  "baseline_avg_reward": -1.0150000000000003,
+  "baseline_checkpoint": "SL/model/checkpoint_v3/v3_best_fp16.pkl",
+  "device": "cuda",
+  "duration_sec": 216.221,
+  "episodes": 200,
+  "illegal_actions": 0,
+  "reward_delta": 4.0600000000000005,
+  "rich_avg_reward": 3.045,
+  "rich_best_rate": 0.36,
+  "rich_checkpoint": "/root/hw9/v5_best.pkl",
+  "rich_positive_rate": 0.305,
+  "rich_worst_rate": 0.41,
+  "sec_per_step": 0.010209,
+  "seed": 20260618,
+  "terminal_games": 189
+}
