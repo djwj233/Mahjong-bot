@@ -23,8 +23,6 @@
 - `reports/`：实验记录、阶段训练摘要、冒烟日志和评测 JSON。
 - `SHA256SUMS`：release zip 和 checkpoint 的哈希。
 
-单独的 PDF 研究报告没有放入仓库，以避免公开目录中出现提交者身份信息。
-
 ## 环境
 
 运行时代码面向 Python 3.6+、PyTorch 1.4+、NumPy 和 MahjongGB。Botzone 运行路径兼容 CPU，并会把 PyTorch/OpenMP 线程数限制为 1。

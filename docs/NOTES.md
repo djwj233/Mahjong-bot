@@ -23,6 +23,3 @@ baselines, but it is heavier on single-core CPU. Online practice and rating
 results can have high variance, so local multi-seed evaluations, illegal-action
 counts, startup smoke checks, and protocol compatibility should all be reviewed
 before release.
-
-The PDF research report is intentionally not tracked in this repository to keep
-the public version anonymous.
