@@ -1,16 +1,28 @@
 # Release Notes
 
-## V5
+## Rich V2 Teacher
 
-V5 is based on the rich_v1 supervised policy. It is the stable recommended release because it is small, mask-first, compatible with the Botzone protocol, and less memory-risky than later larger experiments.
+This release replaces the previous V5 package with the ordinary `rich_v2`
+teacher model.
 
 Important constraints:
 
-- Keep the four-file Botzone protocol format aligned with `docs/botzone_v3_reference.zip`.
-- Keep the `>>>BOTZONE_REQUEST_KEEP_RUNNING<<<` marker.
-- Do not remove the legal action mask.
-- Prefer `/data/v5/v5_best.pkl` for the checkpoint path.
+- Keep the Botzone keep-running marker:
+  `>>>BOTZONE_REQUEST_KEEP_RUNNING<<<`.
+- Keep hard legal-action masking in the model forward pass.
+- Use `release/botzone_rich_v2_teacher.zip` as the code upload archive.
+- Use `/data/rich_v2_teacher/rich_v2_teacher.pt` as the preferred checkpoint
+  location on Botzone.
+- Keep the runtime single-model, no-planner, and no-ensemble unless a later
+  evaluation proves the added CPU risk is worth it.
 
-## Later Experiments
+## Known Tradeoffs
 
-V6/V6-planner were explored after V5. They improved against V3/V4 but did not reliably beat V5 head-to-head and used more memory. They are intentionally not included in this GitHub V5 release folder.
+`rich_v2` is stronger in local mixed-table checks than V5 and V6-planner
+baselines, but it is heavier on single-core CPU. Online practice and rating
+results can have high variance, so local multi-seed evaluations, illegal-action
+counts, startup smoke checks, and protocol compatibility should all be reviewed
+before release.
+
+The PDF research report is intentionally not tracked in this repository to keep
+the public version anonymous.

@@ -3,7 +3,7 @@ from torch import nn
 import torch.nn.functional as F
 
 
-RICH_V1_CHANNELS = 24
+RICH_V2_CHANNELS = 80
 
 
 class ResidualBlock(nn.Module):
@@ -21,8 +21,8 @@ class ResidualBlock(nn.Module):
         return F.relu(x + self.net(x), inplace=True)
 
 
-class RichV1Policy(nn.Module):
-    def __init__(self, channels=RICH_V1_CHANNELS, width=128, blocks=4, dropout=0.08):
+class RichV2Policy(nn.Module):
+    def __init__(self, channels=RICH_V2_CHANNELS, width=256, blocks=8, dropout=0.08):
         super().__init__()
         self.stem = nn.Sequential(
             nn.Conv2d(channels, width, kernel_size=3, padding=1, bias=False),

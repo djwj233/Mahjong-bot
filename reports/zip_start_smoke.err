@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/root/miniconda3/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/root/miniconda3/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/root/hw9/rich_v2_teacher_release/botzone_rich_v2_teacher.zip/__main__.py", line 92, in <module>
+EOFError: EOF when reading a line

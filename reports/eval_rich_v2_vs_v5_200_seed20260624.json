@@ -1,0 +1,22 @@
+{
+  "avg_steps": 97.495,
+  "baseline_avg_reward": -0.225,
+  "baseline_checkpoint": "/root/hw9/v5_best.pkl",
+  "baseline_kind": "rich",
+  "baseline_no_planner": true,
+  "candidate_avg_reward": 0.675,
+  "candidate_best_rate": 0.28,
+  "candidate_checkpoint": "model/checkpoint_rich_v2/stage3_clean_polish/best.pkl",
+  "candidate_kind": "rich_v2",
+  "candidate_no_planner": true,
+  "candidate_positive_rate": 0.25,
+  "candidate_worst_rate": 0.41,
+  "device": "cuda",
+  "duration_sec": 45.574,
+  "episodes": 200,
+  "illegal_actions": 0,
+  "reward_delta": 0.9,
+  "sec_per_step": 0.002337,
+  "seed": 20260624,
+  "terminal_games": 194
+}

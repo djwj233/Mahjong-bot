@@ -1,0 +1,23 @@
+{
+  "avg_steps": 133.0,
+  "duration_sec": 57.253,
+  "episodes": 1,
+  "external_avg_reward": -51.0,
+  "external_bot": "json:env_random:/root/hw9/external_bots/botzone-mahjong-environment",
+  "invalid_games": 0,
+  "last_rewards": {
+    "0": 153.0,
+    "1": -51.0,
+    "2": -51.0,
+    "3": -51.0
+  },
+  "my_avg_reward": 153.0,
+  "my_best_rate": 1.0,
+  "my_bot": "line:rich_v2_teacher:/root/hw9/rich_v2_teacher_release/source",
+  "my_positive_rate": 1.0,
+  "my_worst_rate": 0.0,
+  "reward_delta": 204.0,
+  "sec_per_step": 0.430475,
+  "seed": 20260680,
+  "terminal_games": 1
+}

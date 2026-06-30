@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/root/hw9/rich_v2_teacher_submission/runtime/__main__.py", line 99, in <module>
+    request = input()
+EOFError: EOF when reading a line
